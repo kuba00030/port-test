@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - mapbox-gl@3.37.0
+  - maplibre-gl@6.22.0

@@ -1,0 +1,39 @@
+{
+  "id": "barcelona",
+  "name": "Port of Barcelona",
+  "country": "Spain",
+  "center": [2.1796, 41.366],
+  "powerConnects": [
+    { "id": "IPC-01", "capacityKw": 1600, "position": [2.1771, 41.3721] },
+    { "id": "IPC-02", "capacityKw": 1200, "position": [2.1738, 41.3658] }
+  ],
+  "chargers": [
+    { "id": "BCN-01", "berth": "Moll de Barcelona", "position": [2.17935, 41.37157], "capacityKw": 750, "powerConnectId": "IPC-01", "socketIds": ["A", "B"] },
+    { "id": "BCN-02", "berth": "Moll de Sant Bertran", "position": [2.1764, 41.3671], "capacityKw": 750, "powerConnectId": "IPC-02", "socketIds": ["A", "B"] },
+    { "id": "BCN-03", "berth": "Moll de la Costa", "position": [2.17415, 41.36292], "capacityKw": 500, "powerConnectId": "IPC-02", "socketIds": ["A"] },
+    { "id": "BCN-04", "berth": "Moll d’Espanya", "position": [2.1824, 41.3755], "capacityKw": 350, "powerConnectId": "IPC-01", "socketIds": ["A"] },
+    { "id": "BCN-05", "berth": "Moll Adossat", "position": [2.1819, 41.36134], "capacityKw": 1000, "powerConnectId": "IPC-01", "socketIds": ["A", "B"] },
+    { "id": "BCN-06", "berth": "Moll Oriental", "position": [2.186, 41.3693], "capacityKw": 500, "powerConnectId": "IPC-01", "socketIds": ["A"] },
+    { "id": "BCN-07", "berth": "Moll de Ponent", "position": [2.173, 41.3565], "capacityKw": 350, "powerConnectId": "IPC-02", "socketIds": ["A"] }
+  ],
+  "vessels": [
+    {
+      "id": "v-01", "name": "Mar Blava", "type": "Passenger ferry", "position": [2.17962, 41.37081],
+      "heading": 255, "chargerId": "BCN-01", "batteryPercent": 68, "powerKw": 620,
+      "imo": "9900019", "photoUrl": "/vessels/mar-blava.webp",
+      "flag": { "country": "Spain", "imageUrl": "/flags/es.svg" }
+    },
+    {
+      "id": "v-02", "name": "Catalunya", "type": "Passenger ferry", "position": [2.17741, 41.3673],
+      "heading": 165, "chargerId": "BCN-02", "batteryPercent": 42, "powerKw": 485,
+      "imo": "9900021", "photoUrl": "/vessels/catalunya.webp",
+      "flag": { "country": "Spain", "imageUrl": "/flags/es.svg" }
+    },
+    {
+      "id": "v-03", "name": "Llevant", "type": "Service vessel", "position": [2.1771, 41.36655],
+      "heading": 165, "chargerId": "BCN-02", "batteryPercent": 83, "powerKw": 225,
+      "imo": "9900033", "photoUrl": "/vessels/llevant.webp",
+      "flag": { "country": "Spain", "imageUrl": "/flags/es.svg" }
+    }
+  ]
+}
